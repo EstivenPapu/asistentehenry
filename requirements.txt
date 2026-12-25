@@ -1,0 +1,8 @@
+requests
+openwakeword
+sounddevice
+onnxruntime
+faster-whisper
+piper-tts
+soundfile
+PyQt6
